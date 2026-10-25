@@ -12,7 +12,7 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Building the project...'
-                sh 'ls -lrt'
+                sh 'ls -lrth'
                 echo 'Build completed successfully!'
             }
         }
