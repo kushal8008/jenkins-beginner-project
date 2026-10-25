@@ -13,6 +13,7 @@ pipeline {
             steps {
                 echo 'Building the project...'
                 sh 'ls -lrth'
+                sh 'df -h'
                 echo 'Build completed successfully!'
             }
         }
